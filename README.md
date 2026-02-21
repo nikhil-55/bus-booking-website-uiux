@@ -36,10 +36,10 @@ The prototype follows this user flow:
 ![Bus Listing](assets/bus-listing.png)
 
 ### Seat Selection Page
-![Seat Selection](assets/seat-selection.png)
+![Seat Selection](assets/seats-selection.png)
 
 ### Passenger Details Page
-![Passenger Details](assets/passenger-details.png)
+![Passenger Details](assets/passanger-details.png)
 
 ### Booking Confirmation Page
 ![Booking Confirmation](assets/booking-confirmation.png)
