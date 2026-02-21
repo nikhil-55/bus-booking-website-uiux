@@ -27,7 +27,22 @@ The prototype follows this user flow:
 5. Booking confirmation is shown
 
 ## Tools Used
-- Figma (UI/UX design & prototyping)
+## Screenshots
+
+### Home / Search Page
+![Home Search](assets/home-search.png)
+
+### Bus Listing Page
+![Bus Listing](assets/bus-listing.png)
+
+### Seat Selection Page
+![Seat Selection](assets/seat-selection.png)
+
+### Passenger Details Page
+![Passenger Details](assets/passenger-details.png)
+
+### Booking Confirmation Page
+![Booking Confirmation](assets/booking-confirmation.png)
 
 ## Figma Design Link
 Here is the link to the full interactive prototype:
